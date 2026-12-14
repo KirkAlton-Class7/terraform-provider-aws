@@ -1,0 +1,7 @@
+execution_id: INIT-33706139ea41
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:51:00+00:00"
+commit: 7df0865e02fccd43a93d6a367929a1a1041cb6a3
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/terraform-provider-aws
+observations: KirkAlton-Class7/terraform-provider-aws contains 23041 tracked paths in the analyzed source tree. The largest recognized file groups are Go (7855 .go files), Terraform (2056 .tf files), Markdown (311 .md files), YAML (109 .yml files), shell (25 .sh files), JavaScript (13 .js files), PNG (12 .png files), YAML (7 .yaml files).

@@ -1,0 +1,32 @@
+revision: 7df0865e02fccd43a93d6a367929a1a1041cb6a3
+total: 23041
+root_landmarks:
+  - LICENSE
+  - README.md
+  - go.mod
+file_groups:
+  - extension: .go
+    count: 7855
+    kind: Go
+  - extension: .tf
+    count: 2056
+    kind: Terraform
+  - extension: .md
+    count: 311
+    kind: Markdown
+  - extension: .yml
+    count: 109
+    kind: YAML
+  - extension: .sh
+    count: 25
+    kind: shell
+  - extension: .js
+    count: 13
+    kind: JavaScript
+  - extension: .png
+    count: 12
+    kind: PNG
+  - extension: .yaml
+    count: 7
+    kind: YAML
+reproduce: git ls-tree -r --name-only <revision>
