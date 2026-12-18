@@ -53,3 +53,6 @@ awssdk.patch
 
 # go-vcr recordings
 /testdata
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
